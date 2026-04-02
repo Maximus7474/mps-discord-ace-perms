@@ -1,6 +1,6 @@
 {
-	"name": "fivem-typescript-boilerplate",
-	"author": "Overextended",
+	"name": "mps-discord-ace-perms",
+	"author": "Maximus7474",
 	"version": "0.0.0",
 	"license": "",
 	"description": "",
@@ -9,17 +9,17 @@
 		"web:dev": "cd web && vite dev",
 		"build": "node scripts/build.js",
 		"watch": "node scripts/build.js --watch",
-		"format": "pnpm biome format --write",
-		"lint": "pnpm biome lint --write"
+		"format": "bun biome format --write",
+		"lint": "bun biome lint --write"
 	},
 	"keywords": [
 		"fivem"
 	],
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/communityox/fivem-typescript-boilerplate.git"
+		"url": "https://github.com/Maximus7474/mps-discord-ace-perms.git"
 	},
-	"bugs": "https://github.com/communityox/fivem-typescript-boilerplate/issues",
+	"bugs": "https://github.com/Maximus7474/mps-discord-ace-perms/issues",
 	"devDependencies": {
 		"@citizenfx/client": "latest",
 		"@citizenfx/server": "latest",

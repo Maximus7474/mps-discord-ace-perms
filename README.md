@@ -1,45 +1,23 @@
-# fivem-typescript-boilerplate
+# MPS Discord Ace Perms
 
-A boilerplate for creating FiveM resources with TypeScript.
+A resource that emulates a framework by providing group events and tracking based on discord ace perms.
 
 ## Getting Started
 
-### Node.js v18+
+### bun
 
-Install any LTS release of [`Node.js`](https://nodejs.org/) from v18.
+Install the [`bun`](https://bun.com) runtime and package manager.
 
-### pnpm
-
-Install the [`pnpm`](https://pnpm.io/installation) package manager globally.
-
-```
-npm install -g pnpm
-```
-
-### Setup
-
-Initialise your own repository by using one of the options below.
-
-- [Create a new repository](https://github.com/new?template_name=fivem-typescript-boilerplate&template_owner=communityox) using this template.
-- [Download](https://github.com/communityox/fivem-typescript-boilerplate/archive/refs/heads/main.zip) the template directly.
-- Use the [GitHub CLI](https://cli.github.com/).
-  - `gh repo create <name> --template=communityox/fivem-typescript-boilerplate`
-
-Navigate to your new directory and execute the following command to install dependencies.
-
-```
-pnpm install
-```
 
 ## Development
 
-Use `pnpm watch` to actively rebuild modified files while developing the resource.
+Use `bun watch` to actively rebuild modified files while developing the resource.
 
-During web development, use `pnpm web:dev` to start vite's webserver and watch for changes.
+During web development, use `bun web:dev` to start vite's webserver and watch for changes.
 
 ## Build
 
-Use `pnpm build` to build all project files in production mode.
+Use `bun build` to build all project files in production mode.
 
 To build and create GitHub releases, tag your commit (e.g. `v1.0.0`) and push it.
 
